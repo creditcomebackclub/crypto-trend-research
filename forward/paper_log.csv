@@ -760,7 +760,11 @@ date_utc,strategy,asset,target_weight,reference_close,prior_day_pnl,source
 2026-11-27,H3 top-20 momentum,PUMP-USD,0.25,0.00258,0.014367816091954,Coinbase Exchange public candles
 2026-11-27,H3 top-20 momentum,QNT-USD,0.25,147.78,-0.0025064793343336,Coinbase Exchange public candles
 2026-11-27,H3 top-20 momentum,STRK-USD,0.25,0.03092,0.0107310529845741,Coinbase Exchange public candles
-2026-11-28,H3 top-20 momentum,NEAR-USD,0.25,3.0162,-0.0003851196329072437,Coinbase Exchange public candles
-2026-11-28,H3 top-20 momentum,PUMP-USD,0.25,0.002595,0.00019409937888198447,Coinbase Exchange public candles
-2026-11-28,H3 top-20 momentum,QNT-USD,0.25,146.4,0.0045297967619703505,Coinbase Exchange public candles
-2026-11-28,H3 top-20 momentum,STRK-USD,0.25,0.03176,-0.0009646302250803651,Coinbase Exchange public candles
+2026-11-28,H3 top-20 momentum,NEAR-USD,0.25,3.0162,-0.0003851196329072,Coinbase Exchange public candles
+2026-11-28,H3 top-20 momentum,PUMP-USD,0.25,0.002595,0.0001940993788819,Coinbase Exchange public candles
+2026-11-28,H3 top-20 momentum,QNT-USD,0.25,146.4,0.0045297967619703,Coinbase Exchange public candles
+2026-11-28,H3 top-20 momentum,STRK-USD,0.25,0.03176,-0.0009646302250803,Coinbase Exchange public candles
+2026-11-29,H3 top-20 momentum,NEAR-USD,0.25,2.9685,-0.002429176377901049,Coinbase Exchange public candles
+2026-11-29,H3 top-20 momentum,PUMP-USD,0.25,0.00254,0.0019394879751745697,Coinbase Exchange public candles
+2026-11-29,H3 top-20 momentum,QNT-USD,0.25,141.16,-0.002370310172016804,Coinbase Exchange public candles
+2026-11-29,H3 top-20 momentum,STRK-USD,0.25,0.03031,0.006294383473208487,Coinbase Exchange public candles
