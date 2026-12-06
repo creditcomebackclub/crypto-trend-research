@@ -786,8 +786,12 @@ date_utc,strategy,asset,target_weight,reference_close,prior_day_pnl,source
 2026-12-04,H3 top-20 momentum,PEPE-USD,0.3333333333333333,3.31e-06,-0.0105973025048169,Coinbase Exchange public candles
 2026-12-04,H3 top-20 momentum,QNT-USD,0.3333333333333333,136.32,-0.005052612061373,Coinbase Exchange public candles
 2026-12-04,H3 top-20 momentum,VVV-USD,0.3333333333333333,22.6001,-0.0225230111570463,Coinbase Exchange public candles
-2026-12-05,H1 top-10 trend,VVV-USD,0.26892205843745426,21.5491,-0.006770160939603335,Coinbase Exchange public candles
-2026-12-05,H1 top-10 trend,ZEC-USD,0.27998293646945865,912.98,0.06226304038612349,Coinbase Exchange public candles
-2026-12-05,H3 top-20 momentum,PEPE-USD,0.3333333333333333,2.79e-06,-0.0029850746268657025,Coinbase Exchange public candles
-2026-12-05,H3 top-20 momentum,QNT-USD,0.3333333333333333,117.38,-0.013273086698672665,Coinbase Exchange public candles
-2026-12-05,H3 top-20 momentum,VVV-USD,0.3333333333333333,21.5491,-0.008392112591903237,Coinbase Exchange public candles
+2026-12-05,H1 top-10 trend,VVV-USD,0.2689220584374542,21.5491,-0.0067701609396033,Coinbase Exchange public candles
+2026-12-05,H1 top-10 trend,ZEC-USD,0.2799829364694586,912.98,0.0622630403861234,Coinbase Exchange public candles
+2026-12-05,H3 top-20 momentum,PEPE-USD,0.3333333333333333,2.79e-06,-0.0029850746268657,Coinbase Exchange public candles
+2026-12-05,H3 top-20 momentum,QNT-USD,0.3333333333333333,117.38,-0.0132730866986726,Coinbase Exchange public candles
+2026-12-05,H3 top-20 momentum,VVV-USD,0.3333333333333333,21.5491,-0.0083921125919032,Coinbase Exchange public candles
+2026-12-06,H1 top-10 trend,VVV-USD,0.2635942558339931,23.6028,-0.012803038770464169,Coinbase Exchange public candles
+2026-12-06,H3 top-20 momentum,PEPE-USD,0.3333333333333333,3.01e-06,-0.05220883534136548,Coinbase Exchange public candles
+2026-12-06,H3 top-20 momentum,QNT-USD,0.3333333333333333,111.8,-0.04610294117647058,Coinbase Exchange public candles
+2026-12-06,H3 top-20 momentum,VVV-USD,0.3333333333333333,23.6028,-0.015869578029231463,Coinbase Exchange public candles
