@@ -803,7 +803,11 @@ date_utc,strategy,asset,target_weight,reference_close,prior_day_pnl,source
 2026-12-08,H3 top-20 momentum,PEPE-USD,0.3333333333333333,3.59e-06,0.0564784053156146,Coinbase Exchange public candles
 2026-12-08,H3 top-20 momentum,QNT-USD,0.3333333333333333,118.36,0.0251515966185739,Coinbase Exchange public candles
 2026-12-08,H3 top-20 momentum,VVV-USD,0.3333333333333333,23.7792,-0.0020386193334011,Coinbase Exchange public candles
-2026-12-09,H1 top-10 trend,VVV-USD,0.26365792271301414,23.0029,0.0038250590818649393,Coinbase Exchange public candles
-2026-12-09,H3 top-20 momentum,PEPE-USD,0.3333333333333333,3.7e-06,0.007575757575757569,Coinbase Exchange public candles
-2026-12-09,H3 top-20 momentum,QNT-USD,0.3333333333333333,119.01,-0.005249562536455291,Coinbase Exchange public candles
-2026-12-09,H3 top-20 momentum,VVV-USD,0.3333333333333333,23.0029,0.0048329573576800415,Coinbase Exchange public candles
+2026-12-09,H1 top-10 trend,VVV-USD,0.2636579227130141,23.0029,0.0038250590818649,Coinbase Exchange public candles
+2026-12-09,H3 top-20 momentum,PEPE-USD,0.3333333333333333,3.7e-06,0.0075757575757575,Coinbase Exchange public candles
+2026-12-09,H3 top-20 momentum,QNT-USD,0.3333333333333333,119.01,-0.0052495625364552,Coinbase Exchange public candles
+2026-12-09,H3 top-20 momentum,VVV-USD,0.3333333333333333,23.0029,0.00483295735768,Coinbase Exchange public candles
+2026-12-10,H1 top-10 trend,VVV-USD,0.2639779871010019,24.7666,-0.008724280972323953,Coinbase Exchange public candles
+2026-12-10,H3 top-20 momentum,PEPE-USD,0.3333333333333333,3.66e-06,0.0092592592592593,Coinbase Exchange public candles
+2026-12-10,H3 top-20 momentum,QNT-USD,0.3333333333333333,120.79,0.0025680099334010422,Coinbase Exchange public candles
+2026-12-10,H3 top-20 momentum,VVV-USD,0.3333333333333333,24.7666,-0.011029798109297531,Coinbase Exchange public candles
