@@ -887,8 +887,13 @@ date_utc,strategy,asset,target_weight,reference_close,prior_day_pnl,source
 2026-12-29,H3 top-20 momentum,PEPE-USD,0.3333333333333333,3.75e-06,-0.0086580086580086,Coinbase Exchange public candles
 2026-12-29,H3 top-20 momentum,QNT-USD,0.3333333333333333,118.4,-0.0085857314651676,Coinbase Exchange public candles
 2026-12-29,H3 top-20 momentum,VVV-USD,0.3333333333333333,36.7598,-0.0092760344952533,Coinbase Exchange public candles
-2026-12-30,H1 top-10 trend,VVV-USD,0.34714252669453816,35.6998,0.04907568417908026,Coinbase Exchange public candles
-2026-12-30,H1 top-10 trend,ZEC-USD,0.23322184320114778,864.9,0.0,Coinbase Exchange public candles
+2026-12-30,H1 top-10 trend,VVV-USD,0.3471425266945381,35.6998,0.0490756841790802,Coinbase Exchange public candles
+2026-12-30,H1 top-10 trend,ZEC-USD,0.2332218432011477,864.9,0.0,Coinbase Exchange public candles
 2026-12-30,H3 top-20 momentum,PEPE-USD,0.3333333333333333,3.77e-06,0.0,Coinbase Exchange public candles
-2026-12-30,H3 top-20 momentum,QNT-USD,0.3333333333333333,113.62,0.006717189114708866,Coinbase Exchange public candles
-2026-12-30,H3 top-20 momentum,VVV-USD,0.3333333333333333,35.6998,0.04688677682527853,Coinbase Exchange public candles
+2026-12-30,H3 top-20 momentum,QNT-USD,0.3333333333333333,113.62,0.0067171891147088,Coinbase Exchange public candles
+2026-12-30,H3 top-20 momentum,VVV-USD,0.3333333333333333,35.6998,0.0468867768252785,Coinbase Exchange public candles
+2026-12-31,H1 top-10 trend,VVV-USD,0.3542024474336095,36.4839,-0.00999135869635763,Coinbase Exchange public candles
+2026-12-31,H1 top-10 trend,ZEC-USD,0.2327691174536291,973.71,0.013584796358710448,Coinbase Exchange public candles
+2026-12-31,H3 top-20 momentum,PEPE-USD,0.3333333333333333,3.97e-06,0.000888888888888865,Coinbase Exchange public candles
+2026-12-31,H3 top-20 momentum,QNT-USD,0.3333333333333333,113.37,-0.01421014125724577,Coinbase Exchange public candles
+2026-12-31,H3 top-20 momentum,VVV-USD,0.3333333333333333,36.4839,-0.009593906371824185,Coinbase Exchange public candles
